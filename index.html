@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StatesDocs — Structured Document &amp; Voice Automation Prototypes</title>
+  <meta name="description" content="Independent technical demonstration sandbox for XML UBL/Peppol/Factur-X validation, low-latency STT/QA pipelines, and local media automation.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">SD</span>
+        <span class="brand-name">StatesDocs</span>
+      </div>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#architecture">Architecture</a>
+        <a href="#inspector">XML Inspector</a>
+        <a href="#scope">Scope</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Technical Engineering Sandbox</p>
+        <h1>Structured document validation &amp; voice automation prototypes.</h1>
+        <p class="lead">
+          StatesDocs is an independent, non-commercial demonstration showcase documenting
+          reproducible engineering prototypes for XML e-invoicing structural checks,
+          streaming audio transcription QA, and deterministic local automation workflows.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#inspector">Try XML Inspector</a>
+          <a class="btn btn-ghost" href="#architecture">View Architecture</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="architecture" class="section">
+      <div class="container">
+        <h2>Core Prototype Tracks</h2>
+        <div class="grid">
+          <article class="card">
+            <span class="tag">Track 01</span>
+            <h3>UBL 2.1 / Peppol BIS 3.0 &amp; Factur-X</h3>
+            <p>
+              Deterministic XML schema and structural pre-flight checks verifying core
+              envelope elements, currency codes, party nodes, and monetary totals before
+              downstream processing.
+            </p>
+            <ul>
+              <li>Client-side browser inspection (zero upload)</li>
+              <li>Synthetic sample fixtures only</li>
+              <li>Clear structural pass/missing diagnostics</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="tag">Track 02</span>
+            <h3>Streaming Speech-to-Text &amp; Audio QA</h3>
+            <p>
+              Benchmarking harness for low-latency transcription, speaker turn tagging,
+              and post-processing compliance rules over synthetic technical recordings.
+            </p>
+            <ul>
+              <li>Latency and word-error-rate evaluation</li>
+              <li>Automated redaction filter prototyping</li>
+              <li>Local checkpointing with zero data retention</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <span class="tag">Track 03</span>
+            <h3>Local Media &amp; Pipeline Automation</h3>
+            <p>
+              Reproducible scripting patterns combining hardware-accelerated encoding,
+              manifest checksums, and isolated browser automation on single-node workstations.
+            </p>
+            <ul>
+              <li>SHA-256 content-addressed artifacts</li>
+              <li>Atomic file swaps and bounded logging</li>
+              <li>Strict process and credential isolation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="inspector" class="section section-alt">
+      <div class="container">
+        <h2>Client-Side UBL 2.1 Structural Inspector</h2>
+        <p class="section-sub">
+          Runs entirely in your browser using <code>DOMParser</code>. No data leaves your device.
+          Load the synthetic sample fixture below to inspect core Peppol/UBL invoice fields.
+        </p>
+
+        <div class="inspector-panel">
+          <div class="inspector-toolbar">
+            <button type="button" id="load-sample" class="btn btn-ghost">Load Synthetic Sample</button>
+            <button type="button" id="run-check" class="btn btn-primary">Run Sample Check</button>
+            <button type="button" id="clear-xml" class="btn btn-ghost">Clear</button>
+          </div>
+          <label for="xml-input" class="sr-only">XML Document Input</label>
+          <textarea id="xml-input" spellcheck="false" rows="12" placeholder="Paste an XML UBL 2.1 document or click 'Load Synthetic Sample'..."></textarea>
+          <div id="check-output" class="output" role="status" aria-live="polite">
+            Ready. Click <strong>Load Synthetic Sample</strong> and <strong>Run Sample Check</strong>.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scope" class="section">
+      <div class="container scope-box">
+        <h2>Transparency &amp; Demo Notice</h2>
+        <p>
+          Independent technical demonstration &amp; open-source engineering sandbox — no commercial
+          invoicing, no paid service offering, no cookies, no analytics, and no personal data collection.
+          All XML fixtures embedded on this page use synthetic placeholder values (<code>ACME-DEMO-001</code>).
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>StatesDocs — Technical Demo Showcase</span>
+      <span>Static site hosted on GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
